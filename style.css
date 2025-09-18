@@ -1,0 +1,257 @@
+.header{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 20px 10px;
+    background-color: #ffffff;
+    margin-top: -1vh;
+}
+
+.nav-links{
+    display: flex;
+    gap: 1rem;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+.nav-links a:hover{
+    text-decoration: underline;
+}
+
+.img{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.img span{
+    font-size: 24px;
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 48
+    ;
+    color: #5f6368;
+    cursor: pointer;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    /* margin-top: -1vh;     */
+}
+
+.logo{
+    display: block;
+    margin: 0 auto;
+    width: 285px;
+    height: 94px;
+    margin-top: 23vh;
+}
+
+.search-form{
+    margin-top: 25px;
+}
+
+.search-input{
+    /* width: 570px; */
+    width: 100%;
+    padding: 15px 50px;
+    font-size: 18px;
+    border: 1px solid #d7d9df;
+    border-radius: 29px;
+    box-shadow: none;
+    outline: none;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.search-input:hover {
+  box-shadow: 0 1px 6px rgba(32,33,36,.28);  /* shadow στο hover */
+  border-color: rgba(223,225,229,0);         /* το border γίνεται πιο αχνό */
+}
+
+.search-box{
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 570px;
+}
+
+.search-icon{
+    position: absolute;
+    left: 15px;
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 48
+    ;
+    color: #9aa0a6;
+    cursor: pointer;
+}
+
+.right-icons{
+    position: absolute;
+    right: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.right-icons span{
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 48
+    ;
+    color: #5f6368;
+    cursor: pointer;
+}
+
+
+.buttons{
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    border-radius: 24px;
+}
+
+.buttons input{
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    padding: 8px 40px;
+    color: #3c4043;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* Images.html CSS */
+
+.logo-container{
+  position: relative;
+  display: inline-block;
+}
+
+/* .sub-logo{
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #5f6368;
+} */
+
+
+
+.sub-logo {
+  position: absolute;
+  right: 7px;           /* πιάνει την άκρη δεξιά του logo */
+  bottom: 0px;      /* πόσο κάτω να μπει */
+  font-size: 16px;
+  color: #4285f4;     /* μπλε Google */
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* Advanced.html CSS */
+
+.left-logo{
+    display: block;
+    margin: 0 auto;
+    width: 77px;
+    height: 26px;
+    margin-left: 0px;
+}
+
+.page-title{
+    font-size: 20px;   
+    font-family: Arial, sans-serif;
+    color: #d93025;
+    font-weight: lighter;
+    /* display: flex;
+    justify-content: left;
+    align-items: left; */
+    width: 100%;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.hr{
+    width: 100%;
+    border: 0.2px solid #e6e9ed;
+    margin-top: 10px;
+}
+
+.h3{
+    font-size: 17px;   
+    font-family: Arial, sans-serif;
+    color: #202124;
+    font-weight: lighter;
+    width: 100%;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+.advanced-form{
+    display: grid;
+    grid-template-columns: 200px 400px; /* 1η στήλη: labels, 2η: inputs */
+    column-gap: 20px; /* 12px κάθετο, 20px οριζόντιο κενό */
+    row-gap: 15px; /* κενό μεταξύ των γραμμών */
+    width: 600px;
+    margin-left: 40px; /* απόσταση από αριστερά */
+    align-items: center; /* κάθετη στοίχιση στο κέντρο */
+}
+
+.advanced-form label{
+    justify-self: start; /* στοιχίζει δεξιά */
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #202124;
+}
+
+.advanced-form input[type="text"]{
+    width: 100%;
+    padding: 7px;
+    font-size: 14px;
+    border: 1px solid #d7d9df;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.advanced-form input[type="text"]:focus {
+  border: 1px solid #1a73e8;              /* Google blue */
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);  /* λίγο πιο έντονο */
+  outline: none;                          /* βγάζει το default blue outline */
+}
+
+.advanced-form .advanced-button{
+   grid-column: 2; /* τοποθέτηση στη 2η στήλη */
+   justify-self: end; /* στοιχίζει αριστερά */
+   background-color: #4f86f3;
+   transition: background-color 0.2s ease;
+   color: #ffffff;
+   border: none;
+   border-radius: 4px;
+   padding: 8px 16px;
+   cursor: pointer;
+   font-size: 14px;
+}
+
+.advanced-button:hover{
+    background-color: #185abc;; /* πιο σκούρο μπλε στο hover */
+}

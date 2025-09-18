@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="google-favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+    <header class="header">
+        
+        <div class="left-logo">
+            <a href="index.html">
+                <img src="google-logo-img.png" alt="Google Logo" class="left-logo">
+            </a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Google Search</a>
+        </nav>
+        <div class="img">
+                <span class="material-symbols-outlined">apps</span>
+                <span class="material-symbols-outlined">account_circle</span>
+        </div>
+    </header>
+
+    <main class="main-advanced">
+        <h1 class="page-title">Advanced Search</h1>
+        <hr class="hr">    
+        <br>
+        <h3 class="h3">Find pages with...</h3>
+        <br>
+        <form action="https://www.google.com/search" method="get" class="advanced-form">
+            <label>all these words:</label>
+            <input type="text" name="as_q">
+            
+            <label>this exact word or phrase:</label>
+            <input type="text" name="as_epq">
+            
+            <label>any of these words:</label>
+            <input type="text" name="as_oq">
+            
+            <label>none of these words:</label>
+            <input type="text" name="as_eq">
+            
+            <button type="submit" class="advanced-button">
+                Advanced Search
+            </button>
+        </form>
+    </main>
+</body>
+</html>
